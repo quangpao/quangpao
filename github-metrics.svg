@@ -153,9 +153,9 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="278.4651571869693" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="278.4651571869693" y="0" width="136.00219236107134" height="8" fill="#00A2FF"/>
-                    <rect mask="url(#languages-bar)" x="414.4673495480406" y="0" width="45.532650451959384" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="273.75027473957044" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="273.75027473957044" y="0" width="141.48801899613147" height="8" fill="#00A2FF"/>
+                    <rect mask="url(#languages-bar)" x="415.2382937357019" y="0" width="44.76170626429806" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -167,7 +167,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>60.54%</div>
+                                <div>59.51%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -178,7 +178,7 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>9.9%</div>
+                                <div>9.73%</div>
                             </small>
                         </div>
                     </section>
@@ -191,7 +191,7 @@
                                 Luau
                             </div>
                             <small>
-                                <div>29.57%</div>
+                                <div>30.76%</div>
                             </small>
                         </div>
                     </section>
@@ -1282,7 +1282,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 24 Dec 2026, 20:37:20 (timezone Asia/Ho_Chi_Minh) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 25 Dec 2026, 05:40:48 (timezone Asia/Ho_Chi_Minh) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
